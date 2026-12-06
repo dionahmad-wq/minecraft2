@@ -2,3 +2,5 @@ node_modules/
 stills/
 out_raw.mp4
 render.log
+part*.mp4
+r*.log
