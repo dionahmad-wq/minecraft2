@@ -1,6 +1,8 @@
 # Was wäre, wenn ALLES EIS der Welt schmilzt?
 
-**Video:** `eis-schmilzt_tiktok.mp4` · 1080×1920 · 30 fps · 44,5 s · ohne Ton (Musik kommt in TikTok dazu)
+**Video:** `eis-schmilzt_tiktok_roboterstimme.mp4` · 1080×1920 · 30 fps · 44,5 s · mit Voiceover (ElevenLabs „Freaky Robot“, eleven_multilingual_v2, Lautheit ca. −14 LUFS), ohne Musik
+
+Ohne Ton: `eis-schmilzt_tiktok.mp4`
 
 ## 1. Idee und warum es viral gehen kann
 
@@ -35,20 +37,20 @@
 |---|---|---|
 | 0:00–0:02,6 | Was wäre, wenn **ALLES EIS** der Welt schmilzt? | Was wäre, wenn alles Eis der Welt schmilzt? |
 | 0:02,6–0:08,6 | Das Meer steigt um rund **70 METER** · Antarktis + Grönland + alle Gletscher · Schätzung: würde 5.000+ Jahre dauern | Antarktis, Grönland, jeder Gletscher, alles weg. Das Meer steigt um rund siebzig Meter. |
-| 0:08,6–0:15,2 | FOLGE 1 · London, Venedig, Amsterdam: **UNTER WASSER** · …und die ganze Nordseeküste | Folge eins: London, Venedig, Amsterdam, unter Wasser. Und die ganze Nordseeküste gleich mit. |
+| 0:08,6–0:15,2 | FOLGE 1 · London, Venedig, Amsterdam: **UNTER WASSER** · …und die ganze Nordseeküste | Folge eins: London, Venedig, Amsterdam, unter Wasser. Und die ganze Nordseeküste. |
 | 0:15,2–0:22 | FOLGE 2 · Sogar **BERLIN** ginge unter · Pegel: Hamburg ca. 6 m, Berlin ca. 34 m, Meer +70 m | Folge zwei: Berlin-Mitte liegt nur etwa vierunddreißig Meter hoch. Rechnerisch stünde sogar die Hauptstadt unter Wasser. |
 | 0:22–0:30 | FOLGE 3 · Fast **70 %** des Süßwassers steckt im Eis · Schmilzt es, wird es **SALZIG** | Folge drei: Fast siebzig Prozent des Süßwassers der Erde stecken im Eis. Schmilzt es, fließt alles ins salzige Meer. |
-| 0:30–0:38,4 | DER TWIST · Die Erde dreht sich **LANGSAMER** → Die Tage werden **LÄNGER** · Messbar – schon heute (Millisekunden) | Und jetzt das Krasseste: Das Wasser wandert von den Polen zum Äquator und bremst die Erde. Die Tage werden länger. Forscher messen das schon heute, um Millisekunden. |
+| 0:30–0:38,4 | DER TWIST · Die Erde dreht sich **LANGSAMER** → Die Tage werden **LÄNGER** · Messbar – schon heute (Millisekunden) | Und jetzt das Krasseste: Das Wasser wandert von den Polen zum Äquator und bremst die Erde. Die Tage werden länger. Forscher messen das schon heute. |
 | 0:38,4–0:44,5 | Welches Szenario soll ich als **NÄCHSTES** machen? · Schreib's in die Kommentare! | Welches Szenario soll ich als Nächstes machen? Schreib's in die Kommentare! |
 
 ## 4. Voiceover komplett (zum Einsprechen oder für eine KI-Stimme)
 
 > Was wäre, wenn alles Eis der Welt schmilzt?
 > Antarktis, Grönland, jeder Gletscher, alles weg. Das Meer steigt um rund siebzig Meter.
-> Folge eins: London, Venedig, Amsterdam, unter Wasser. Und die ganze Nordseeküste gleich mit.
+> Folge eins: London, Venedig, Amsterdam, unter Wasser. Und die ganze Nordseeküste.
 > Folge zwei: Berlin-Mitte liegt nur etwa vierunddreißig Meter hoch. Rechnerisch stünde sogar die Hauptstadt unter Wasser.
 > Folge drei: Fast siebzig Prozent des Süßwassers der Erde stecken im Eis. Schmilzt es, fließt alles ins salzige Meer.
-> Und jetzt das Krasseste: Das Wasser wandert von den Polen zum Äquator und bremst die Erde. Die Tage werden länger. Forscher messen das schon heute, um Millisekunden.
+> Und jetzt das Krasseste: Das Wasser wandert von den Polen zum Äquator und bremst die Erde. Die Tage werden länger. Forscher messen das schon heute.
 > Welches Szenario soll ich als Nächstes machen? Schreib's in die Kommentare!
 
 (ca. 105 Wörter, für 44 s zügig, aber gut sprechbar. Wenn es zu knapp wird, „gleich mit“ und „der Erde“ weglassen.)
