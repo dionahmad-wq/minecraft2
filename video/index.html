@@ -646,6 +646,48 @@ window.renderFrame = (t) => {
   drawUI(t);
   return true;
 };
+
+// =================================================================== PROFILBILD (Kubi)
+function gradTex(top, bot) { const c = document.createElement('canvas'); c.width = 4; c.height = 256; const g = c.getContext('2d');
+  const gr = g.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, top); gr.addColorStop(1, bot); g.fillStyle = gr; g.fillRect(0, 0, 4, 256);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
+window.renderProfile = (variant) => {
+  renderer.setSize(1080, 1080, false); document.getElementById('gl').style.height = '1080px';
+  const pc = new THREE.PerspectiveCamera(32, 1, 0.1, 900);
+  g2.clearRect(0, 0, W, H);
+  if (variant === 'erde') {
+    updateEarth(0.05, 0); spin.rotation.y = 2.2; updateFlow(0, false); arrow.visible = false;
+    const K = kubiSpace; K.root.visible = true; K.root.scale.setScalar(1); K.root.position.set(0, -1.25, 0); K.root.rotation.set(0, 0.25, 0);
+    poseKubi(K, 'wave', 0.35); K.face('happy');
+    // Kubi vorne, Erde groß dahinter
+    K.root.position.set(0, 0, 60); pc.position.set(0.5, 2.2, 64.4); pc.lookAt(0.1, 1.95, 60);
+    earth.position.set(0, 0, 0); pc.updateProjectionMatrix(); renderer.render(space, pc);
+    // Erde als Hintergrund: zweite Kamera-Lage simulieren -> Erde näher an Kubi rücken
+    return true;
+  }
+  const sc = new THREE.Scene();
+  sc.background = variant === 'frage' ? gradTex('#ffd23f', '#ff9f1c') : gradTex('#3f8fe8', '#9fd8ff');
+  sc.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.5));
+  const dl = new THREE.DirectionalLight(0xffffff, 2.2); dl.position.set(-3, 5, 6); sc.add(dl);
+  const K = makeKubi(); sc.add(K.root);
+  // schwebende Würfel
+  const r = rng(variant === 'frage' ? 5 : 8); const mats = [MAT.grass, MAT.ice, MAT.sand, MAT.leaves, MAT.stone];
+  for (let i = 0; i < 9; i++) { const m = new THREE.Mesh(BOX, mats[i % mats.length]); const ang = i / 9 * Math.PI * 2 + 0.3;
+    const rad = 1.35 + r() * 0.25; m.position.set(Math.cos(ang) * rad, 2.0 + Math.sin(ang) * rad * 0.9, -0.9 - r() * 1.0);
+    const s = 0.28 + r() * 0.2; m.scale.setScalar(s); m.rotation.set(r() * 2, r() * 2, r()); sc.add(m); }
+  if (variant === 'frage') { poseKubi(K, 'worried', 0.2); K.armL.rotation.set(0, 0, -0.25); K.armR.rotation.set(-0.4, 0, 2.75); K.face('shock'); K.head.rotation.z = 0.12; K.root.rotation.y = 0.2; }
+  else { poseKubi(K, 'wave', 0.35); K.face('happy'); K.root.rotation.y = -0.15; }
+  pc.position.set(0.1, 2.15, 4.3); pc.lookAt(0, 1.95, 0); pc.updateProjectionMatrix();
+  renderer.render(sc, pc);
+  if (variant === 'frage') { // Pixel-Fragezeichen in Sprechblase
+    const P = 15, ox = 745, oy = 170; const q = ['.####.', '##..##', '....##', '...##.', '..##..', '..##..', '......', '..##..'];
+    g2.fillStyle = '#0b0d1a'; g2.fillRect(ox - 2 * P, oy - 2 * P, 10 * P, 12 * P); g2.fillRect(ox, oy + 10 * P, 2 * P, 2 * P);
+    g2.fillStyle = '#ffffff'; g2.fillRect(ox - P, oy - P, 8 * P, 10 * P); g2.fillRect(ox + P / 2, oy + 9 * P, P, 2 * P);
+    g2.fillStyle = '#e8343e'; q.forEach((row, y) => [...row].forEach((ch, x) => { if (ch === '#') g2.fillRect(ox + x * P, oy + y * P, P, P); }));
+  }
+  return true;
+};
+
 window.DURATION = DURATION; window.FPS = FPS;
 await document.fonts.load('700 50px Pix'); await document.fonts.load('500 50px Pix');
 window.ready = true;
