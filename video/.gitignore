@@ -4,3 +4,9 @@ out_raw.mp4
 render.log
 part*.mp4
 r*.log
+vo/*.mp3
+vo/*_trim.wav
+vo/*_fit.wav
+vo/proben/
+vo/voiceover.wav
+eis-schmilzt_tiktok_mit-stimme.mp4
