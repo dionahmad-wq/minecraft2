@@ -1,0 +1,6 @@
+stills/
+p*.mp4
+p*.log
+vo/*.mp3
+vo/*.wav
+_*.js
